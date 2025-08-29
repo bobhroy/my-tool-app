@@ -1,0 +1,9 @@
+
+
+import { createToolSlice } from "./toolSlice";
+
+export default createToolSlice("colorItemTool", [
+  { id:1, name: 'red', hexcode: 'ff0000' },
+  { id:2, name: 'green', hexcode: '00ff00' },
+  { id:3, name: 'blue', hexcode: '0000ff' },
+]);
